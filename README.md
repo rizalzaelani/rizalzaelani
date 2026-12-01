@@ -1,137 +1,148 @@
 <div align="center">
-  <img src="assets/l-brooding.gif" alt="L Lawliet — Death Note" width="520" />
+  <img src="assets/r-lawliet-screen.svg" alt="R // Lawliet Broadcast Screen" width="100%" />
 </div>
 
-<h1 align="center">Hi 👋, I'm Rizal Zaelani</h1>
+<br />
+
+<div align="center">
+  <img src="assets/l-brooding.gif" alt="L Lawliet — Brooding" width="490" />
+</div>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=E11D48&center=true&vCenter=true&width=680&lines=Full-Stack+Developer+%40+Nocola+IoT+Solution;Building+Web%2C+IoT%2C+ERP+%26+AI+Systems;TypeScript+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+Swift+%E2%80%A2+.NET;%22If+I+sit+normally%2C+my+deductive+skills+drop+40%25.%22" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=I+am+R.+%E2%80%94+Full-Stack+Developer+%40+Nocola+IoT+Solution;Analyzing+systems...+99.7%25+probability+of+clean+architecture;TypeScript+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+Swift+%E2%80%A2+.NET;Justice+will+prevail.+Clean+code+will+ship." alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rizalzaelani&label=PROFILE+VIEWS&color=18181b&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=rizalzaelani&label=SURVEILLANCE&color=050507&style=flat-square" alt="Views" />
   <a href="https://github.com/rizalzaelani?tab=followers">
-    <img src="https://img.shields.io/github/followers/rizalzaelani?label=Followers&style=for-the-badge&color=E11D48&labelColor=18181b&logo=github&logoColor=white" alt="GitHub Followers" />
+    <img src="https://img.shields.io/github/followers/rizalzaelani?label=ALLIES&style=flat-square&color=DC2626&labelColor=050507&logo=github&logoColor=white" alt="Followers" />
   </a>
   <a href="https://portfolio-rizal-zaelani.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live-FAFAFA?style=for-the-badge&logo=vercel&logoColor=black&labelColor=18181b" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/DOSSIER-PORTFOLIO-FAFAFA?style=flat-square&logo=vercel&logoColor=black&labelColor=050507" alt="Portfolio" />
   </a>
   <a href="mailto:zaelanirizal.rz@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Connect-E11D48?style=for-the-badge&logo=gmail&logoColor=white&labelColor=18181b" alt="Email" />
+    <img src="https://img.shields.io/badge/WATARI_RELAY-EMAIL-DC2626?style=flat-square&logo=gmail&logoColor=white&labelColor=050507" alt="Email" />
   </a>
 </p>
 
 <p align="center">
-  <b>late night coding mode</b> &nbsp;<img src="assets/cat-typing.gif" width="42" alt="Cat typing" />&nbsp; <b>fueled by coffee &amp; sweets</b>
+  <code>SURVEILLANCE CAM #04 // 02:14 AM</code> &nbsp;<img src="assets/cat-typing.gif" width="40" alt="Cat typing" />&nbsp; <code>SUBJECT STILL SHIPPING CODE</code>
 </p>
 
 ---
 
-## 🕵️ About Me
+<table>
+  <tr>
+    <td width="62%" valign="middle">
+      <img src="assets/r-dossier-panel.svg" alt="Task Force File — Subject R" width="100%" />
+    </td>
+    <td width="38%" valign="middle" align="center">
+      <img src="assets/l-sitting.gif" alt="I have to sit like this" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<img src="assets/l-sitting.gif" width="230" align="right" alt="L sitting on chair" />
-
-- 🔭 Full-Stack Developer at **Nocola IoT Solution** (`Purbalingga, Indonesia`)
-- 🛠️ Building **enterprise web apps, IoT platforms, ERP/distributor systems, and AI tools**
-- 🌱 Exploring **AI-assisted developer workflows, real-time IoT, and Swift/Apple ecosystems**
-- 🌐 Portfolio: **[portfolio-rizal-zaelani.vercel.app](https://portfolio-rizal-zaelani.vercel.app)**
-- 📫 Contact: **[zaelanirizal.rz@gmail.com](mailto:zaelanirizal.rz@gmail.com)**
-- 💬 *"I have to sit like this — otherwise my reasoning ability drops by 40%."*
-
-<br clear="right" />
-
----
-
-## 🚀 Featured Projects & Live Demos
-
-### 🌐 Public Repositories (5)
-
-| Project | Stack | Description | Link |
-| :--- | :---: | :--- | :--- |
-| **PLIMS-DEV** | `TypeScript` | PLIMS platform development &amp; web application. | [Live App](https://plims-dev.vercel.app) · [Code](https://github.com/rizalzaelani/PLIMS-DEV) |
-| **Try Next.js** | `TypeScript` | Modern Next.js architecture and UI experimentation playground. | [Live App](https://try-nextjs-gilt.vercel.app) · [Code](https://github.com/rizalzaelani/try-nextjs) |
-| **Labora** | `JavaScript` | Web application project. | [Code](https://github.com/rizalzaelani/labora) |
-| **rizalzaelani.github.io** | `HTML` | GitHub Pages personal site. | [Code](https://github.com/rizalzaelani/rizalzaelani.github.io) |
-| **rizalzaelani** | `Actions` | Custom GitHub profile README &amp; automated workflows. | [Code](https://github.com/rizalzaelani/rizalzaelani) |
-
-### 🔒 Private & Enterprise Works (30)
-
-<details>
-<summary><b>View All 30 Private &amp; Client Projects (1–12, 14–31)</b></summary>
 <br />
 
-| # | Project | Stack | Description | Link / Status |
-| :-: | :--- | :---: | :--- | :---: |
-| 1 | **CU-ONE** | `TypeScript` | TypeScript application project. | `🔒 Private` |
-| 2 | **ContentForge** | `TypeScript` | AI-powered content creation &amp; workflow platform. | [Live App](https://content-forge-hazel.vercel.app) |
-| 3 | **ELITE_APPLICATION** | `PHP` | ELITE APPLICATION. | `🔒 Private` |
-| 4 | **InventoryApps-be** | `C#` `.NET 6` | Inventory Apps Back-end .NET CORE 6. | `🔒 Private` |
-| 5 | **InventoryApps-fe** | `JavaScript` | Simple management inventory to trace handover event. | `🔒 Private` |
-| 6 | **PLIMS** | `Full-Stack` | PLIMS core system. | `🔒 Private` |
-| 7 | **autoclip** | `Python` | Automated video clipping &amp; processing tool. | `🔒 Private` |
-| 8 | **carousel-generator** | `TypeScript` | Automated social media carousel generator. | `🔒 Private` |
-| 9 | **catra-upaya-salesman** | `JavaScript` | Salesman operations &amp; tracking application. | `🔒 Private` |
-| 10 | **cocomecca** | `Web` | Website cocomecca.com. | `🔒 Private` |
-| 11 | **countdown-unaz** | `JavaScript` | Countdown unaz nurma back to Indonesia. | [Live App](https://unaziscominghome.vercel.app) |
-| 12 | **cse.nocola.co.id** | `PHP` | Customer Management Nocola IoT Solution. | `🔒 Private` |
-| 13 | **erp-bosowa-energi** | `JavaScript` | Enterprise Resource Planning PT. Bosowa Energi. | `🔒 Private` |
-| 14 | **erp-distributor** | `TypeScript` | Enterprise Resource Planning &amp; distribution system. | `🔒 Private` |
-| 15 | **flux-ioh** | `PHP` | Replikasi flux console untuk Indosat. | `🔒 Private` |
-| 16 | **heartfelt-envelope-design** | `TypeScript` | Interactive digital letter &amp; animated envelope. | [Live App](https://a-letter-to-you.vercel.app) |
-| 17 | **ikaftusk** | `HTML` | Web platform project. | `🔒 Private` |
-| 18 | **logsheet_geodipa** | `CSS` `Web` | Implementation of Logsheet Digital PT. Geo Dipa Energi. | `🔒 Private` |
-| 19 | **logsheet_legacy** | `PHP` | Digital logsheet legacy system. | `🔒 Private` |
-| 20 | **logsheet_php** | `PHP` | Digital logsheet PHP application. | `🔒 Private` |
-| 21 | **my-portfolio** | `MDX` | Developer portfolio built with MDX. | [Live App](https://my-portfolio-delta-wine.vercel.app) |
-| 22 | **personal-assistance** | `JavaScript` | MyAssist — Personal Assistant PWA (Tasks, Habits, Schedule, Ideas). | [Live App](https://personal-assistance-theta.vercel.app) |
-| 23 | **portfolio-rizal-zaelani** | `TypeScript` | Personal developer portfolio. | [Live App](https://portfolio-rizal-zaelani.vercel.app) |
-| 24 | **rizal-zaelani-portfolio** | `JavaScript` | Developer portfolio showcase. | [Live App](https://portfolio-rizal-zaelani-oybl.vercel.app) |
-| 25 | **story-generator** | `Python` | Automated story generation pipeline. | `🔒 Private` |
-| 26 | **tj-distributor** | `JavaScript` | Distributor Apps Terus Jaya. | `🔒 Private` |
-| 27 | **try_react_1** | `JavaScript` | React.js exploration project. | `🔒 Private` |
-| 28 | **uas-algoritma-soal3** | `C` | Program C penghitungan diskon belanja — UAS Algoritma. | `🔒 Private` |
-| 29 | **zae-catalog-product** | `Web` | Product catalog web application. | `🔒 Private` |
-| 30 | **zaescale** | `TypeScript` | Zae AI image upscaler web application. | `🔒 Private` |
+<div align="center">
+  <img src="assets/r-section-evidence.svg" alt="02 // Evidence Board" width="100%" />
+</div>
+
+<br />
+
+**`PUBLIC_EVIDENCE (05)`**
+
+| Case ID | Project | Stack | Summary | Access |
+| :---: | :--- | :---: | :--- | :--- |
+| `PUB-01` | **PLIMS-DEV** | `TypeScript` | PLIMS platform development &amp; web application. | [Live](https://plims-dev.vercel.app) · [Repo](https://github.com/rizalzaelani/PLIMS-DEV) |
+| `PUB-02` | **Try Next.js** | `TypeScript` | Modern Next.js architecture &amp; UI experimentation. | [Live](https://try-nextjs-gilt.vercel.app) · [Repo](https://github.com/rizalzaelani/try-nextjs) |
+| `PUB-03` | **Labora** | `JavaScript` | Web application project. | [Repo](https://github.com/rizalzaelani/labora) |
+| `PUB-04` | **rizalzaelani.github.io** | `HTML` | GitHub Pages personal site. | [Repo](https://github.com/rizalzaelani/rizalzaelani.github.io) |
+| `PUB-05` | **rizalzaelani** | `SVG` `Actions` | Custom GitHub profile &amp; automated workflows. | [Repo](https://github.com/rizalzaelani/rizalzaelani) |
+
+<details>
+<summary><code>🔒 CLICK TO DECRYPT 30 CLASSIFIED CASE FILES (01–12, 14–31)</code></summary>
+<br />
+
+| File | Project | Stack | Summary | Clearance |
+| :---: | :--- | :---: | :--- | :---: |
+| `01` | **CU-ONE** | `TypeScript` | TypeScript application project. | `CLASSIFIED` |
+| `02` | **ContentForge** | `TypeScript` | AI-powered content creation &amp; workflow platform. | [Live](https://content-forge-hazel.vercel.app) |
+| `03` | **ELITE_APPLICATION** | `PHP` | ELITE APPLICATION. | `CLASSIFIED` |
+| `04` | **InventoryApps-be** | `C#` `.NET 6` | Inventory Apps Back-end .NET CORE 6. | `CLASSIFIED` |
+| `05` | **InventoryApps-fe** | `JavaScript` | Simple management inventory to trace handover event. | `CLASSIFIED` |
+| `06` | **PLIMS** | `Full-Stack` | PLIMS core system. | `CLASSIFIED` |
+| `07` | **autoclip** | `Python` | Automated video clipping &amp; processing tool. | `CLASSIFIED` |
+| `08` | **carousel-generator** | `TypeScript` | Automated social media carousel generator. | `CLASSIFIED` |
+| `09` | **catra-upaya-salesman** | `JavaScript` | Salesman operations &amp; tracking application. | `CLASSIFIED` |
+| `10` | **cocomecca** | `Web` | Website cocomecca.com. | `CLASSIFIED` |
+| `11` | **countdown-unaz** | `JavaScript` | Countdown unaz nurma back to Indonesia. | [Live](https://unaziscominghome.vercel.app) |
+| `12` | **cse.nocola.co.id** | `PHP` | Customer Management Nocola IoT Solution. | `CLASSIFIED` |
+| `13` | **erp-bosowa-energi** | `JavaScript` | Enterprise Resource Planning PT. Bosowa Energi. | `CLASSIFIED` |
+| `14` | **erp-distributor** | `TypeScript` | Enterprise Resource Planning &amp; distribution system. | `CLASSIFIED` |
+| `15` | **flux-ioh** | `PHP` | Replikasi flux console untuk Indosat. | `CLASSIFIED` |
+| `16` | **heartfelt-envelope-design** | `TypeScript` | Interactive digital letter &amp; animated envelope. | [Live](https://a-letter-to-you.vercel.app) |
+| `17` | **ikaftusk** | `HTML` | Web platform project. | `CLASSIFIED` |
+| `18` | **logsheet_geodipa** | `CSS` `Web` | Implementation of Logsheet Digital PT. Geo Dipa Energi. | `CLASSIFIED` |
+| `19` | **logsheet_legacy** | `PHP` | Digital logsheet legacy system. | `CLASSIFIED` |
+| `20` | **logsheet_php** | `PHP` | Digital logsheet PHP application. | `CLASSIFIED` |
+| `21` | **my-portfolio** | `MDX` | Developer portfolio built with MDX. | [Live](https://my-portfolio-delta-wine.vercel.app) |
+| `22` | **personal-assistance** | `JavaScript` | MyAssist — Personal Assistant PWA (Tasks, Habits, Schedule, Ideas). | [Live](https://personal-assistance-theta.vercel.app) |
+| `23` | **portfolio-rizal-zaelani** | `TypeScript` | Personal developer portfolio. | [Live](https://portfolio-rizal-zaelani.vercel.app) |
+| `24` | **rizal-zaelani-portfolio** | `JavaScript` | Developer portfolio showcase. | [Live](https://portfolio-rizal-zaelani-oybl.vercel.app) |
+| `25` | **story-generator** | `Python` | Automated story generation pipeline. | `CLASSIFIED` |
+| `26` | **tj-distributor** | `JavaScript` | Distributor Apps Terus Jaya. | `CLASSIFIED` |
+| `27` | **try_react_1** | `JavaScript` | React.js exploration project. | `CLASSIFIED` |
+| `28` | **uas-algoritma-soal3** | `C` | Program C penghitungan diskon belanja — UAS Algoritma. | `CLASSIFIED` |
+| `29` | **zae-catalog-product** | `Web` | Product catalog web application. | `CLASSIFIED` |
+| `30` | **zaescale** | `TypeScript` | Zae AI image upscaler web application. | `CLASSIFIED` |
 
 </details>
 
----
-
-## 🛠️ Tech Stack & Tools
+<br />
 
 <div align="center">
-
-![TypeScript](https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=3776AB)
-![PHP](https://img.shields.io/badge/PHP-18181B?style=for-the-badge&logo=php&logoColor=777BB4)
-![Swift](https://img.shields.io/badge/Swift-18181B?style=for-the-badge&logo=swift&logoColor=F05138)
-![C#](https://img.shields.io/badge/C%23-18181B?style=for-the-badge&logo=csharp&logoColor=239120)
-![C](https://img.shields.io/badge/C-18181B?style=for-the-badge&logo=c&logoColor=00599C)
-![Next.js](https://img.shields.io/badge/Next.js-18181B?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=nodedotjs&logoColor=339933)
-![.NET](https://img.shields.io/badge/.NET-18181B?style=for-the-badge&logo=dotnet&logoColor=512BD4)
-![Docker](https://img.shields.io/badge/Docker-18181B?style=for-the-badge&logo=docker&logoColor=2496ED)
-![MySQL](https://img.shields.io/badge/MySQL-18181B?style=for-the-badge&logo=mysql&logoColor=4479A1)
-![Vercel](https://img.shields.io/badge/Vercel-18181B?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Summary" width="100%" />
+  <img src="assets/r-section-arsenal.svg" alt="03 // Deduction Arsenal" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=0D1117&ring=E11D48&fire=FAFAFA&currStreakLabel=E11D48" alt="GitHub Streak" />
+
+`CORE LANGUAGES`
+<br />
+![TypeScript](https://img.shields.io/badge/TypeScript-050507?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-050507?style=flat-square&logo=javascript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-050507?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-050507?style=flat-square&logo=php&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-050507?style=flat-square&logo=swift&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-050507?style=flat-square&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/C-050507?style=flat-square&logo=c&logoColor=white)
+
+`FRAMEWORKS & INFRASTRUCTURE`
+<br />
+![Next.js](https://img.shields.io/badge/Next.js-050507?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-050507?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-050507?style=flat-square&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-050507?style=flat-square&logo=dotnet&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-050507?style=flat-square&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-050507?style=flat-square&logo=mysql&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-050507?style=flat-square&logo=vercel&logoColor=white)
+
+</div>
+
+<br />
+
+<div align="center">
+  <img src="assets/r-section-telemetry.svg" alt="04 // Surveillance Telemetry" width="100%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=050507&ring=DC2626&fire=FAFAFA&currStreakLabel=DC2626" alt="Streak Telemetry" />
 </div>
 
 <br />
@@ -140,12 +151,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake.svg" />
-    <img alt="Snake contribution animation" src="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake-dark.svg" />
+    <img alt="Snake contribution trace" src="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake-dark.svg" />
   </picture>
 </div>
 
 <details>
-<summary><b>👾 Switch to Pacman Mode</b></summary>
+<summary><code>👾 SWITCH TO PACMAN TRACE</code></summary>
 <br />
 <div align="center">
   <picture>
@@ -158,12 +169,19 @@
 
 ---
 
-<div align="center">
-  <img src="assets/l-neon.gif" alt="L Lawliet Neon" width="420" />
-  <br /><br />
-  <i>❝Learn to treasure your life, because unfortunately, it can be taken away from you anytime.❞ — L Lawliet</i>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/l-neon.gif" alt="L Neon Resolve" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/l-shadowed.gif" alt="L Shadowed Silence" width="100%" />
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:18181B,50:991B1B,100:E11D48&height=100&section=footer" width="100%" />
-</div>
+<p align="center">
+  <i>❝Learn to treasure your life, because unfortunately, it can be taken away from you anytime.❞ — L Lawliet</i>
+  <br /><br />
+  <code>END OF TRANSMISSION // JUSTICE WILL PREVAIL — R</code>
+</p>
