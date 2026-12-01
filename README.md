@@ -8,6 +8,8 @@
   <img src="assets/l-brooding.gif" alt="L Lawliet — Brooding" width="490" />
 </div>
 
+<h1 align="center">Hi 👋, I'm Rizal Zaelani</h1>
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=DC2626&center=true&vCenter=true&width=700&lines=I+am+R.+%E2%80%94+Full-Stack+Developer+%40+Nocola+IoT+Solution;Analyzing+systems...+99.7%25+probability+of+clean+architecture;TypeScript+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+Swift+%E2%80%A2+.NET;Justice+will+prevail.+Clean+code+will+ship." alt="Typing SVG" />
