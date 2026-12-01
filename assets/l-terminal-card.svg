@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 275" width="100%" height="275">
+  <rect width="820" height="275" rx="12" fill="#070709" stroke="#27272A" stroke-width="1.5" />
+
+  <!-- Window Title Bar -->
+  <rect width="820" height="36" rx="12" fill="#111114" />
+  <rect y="20" width="820" height="16" fill="#111114" />
+  <circle cx="22" cy="18" r="5.5" fill="#DC2626" />
+  <circle cx="40" cy="18" r="5.5" fill="#52525B" />
+  <circle cx="58" cy="18" r="5.5" fill="#52525B" />
+  <text x="410" y="22" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    L-NETWORK // CASE_DOSSIER.json
+  </text>
+
+  <!-- Dossier Content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
+    <text x="24" y="64" fill="#DC2626">❯ <tspan fill="#FAFAFA">decrypt --target rizalzaelani</tspan></text>
+
+    <text x="24" y="90" fill="#71717A">{</text>
+    <text x="44" y="112" fill="#E4E4E7">"subject"<tspan fill="#71717A">:</tspan> <tspan fill="#FAFAFA">"Rizal Zaelani"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="44" y="134" fill="#E4E4E7">"codename"<tspan fill="#71717A">:</tspan> <tspan fill="#DC2626">"L"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="44" y="156" fill="#E4E4E7">"division"<tspan fill="#71717A">:</tspan> <tspan fill="#FAFAFA">"Full-Stack Developer @ Nocola IoT Solution"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="44" y="178" fill="#E4E4E7">"headquarters"<tspan fill="#71717A">:</tspan> <tspan fill="#FAFAFA">"Purbalingga, Indonesia 🇮🇩"</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="44" y="200" fill="#E4E4E7">"specialties"<tspan fill="#71717A">:</tspan> <tspan fill="#A1A1AA">["Web Apps", "IoT Systems", "ERP", "AI Tools"]</tspan><tspan fill="#71717A">,</tspan></text>
+    <text x="44" y="222" fill="#E4E4E7">"fuel"<tspan fill="#71717A">:</tspan> <tspan fill="#FDE68A">["Black Coffee", "Sugar Cubes", "Late Night Code"]</tspan></text>
+    <text x="24" y="244" fill="#71717A">}</text>
+
+    <text x="24" y="264" fill="#DC2626">❯ <tspan fill="#A1A1AA">awaiting next clue</tspan></text>
+    <rect x="184" y="252" width="8" height="14" fill="#FAFAFA">
+      <animate attributeName="opacity" values="1;0;1" dur="1.0s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
