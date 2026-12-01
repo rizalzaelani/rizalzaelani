@@ -47,26 +47,56 @@
 
 ## 🚀 Featured Projects & Live Demos
 
-### 🌐 Public & Live Projects
+### 🌐 Public Repositories (5)
 
 | Project | Stack | Description | Link |
 | :--- | :---: | :--- | :--- |
-| **ContentForge** | `TypeScript` `Next.js` | AI-powered content creation and workflow automation platform. | [Live App](https://content-forge-hazel.vercel.app) |
-| **DSH Lite** | `Swift` | Lightweight native Apple ecosystem application built with Swift. | [Source Code](https://github.com/rizalzaelani/dsh-lite) |
-| **Heartfelt Envelope** | `TypeScript` | Interactive digital letter & animated envelope web experience. | [Live App](https://a-letter-to-you.vercel.app) |
-| **Developer Portfolio** | `TypeScript` `Next.js` | Personal portfolio showcasing projects, skills, and engineering work. | [Live Site](https://portfolio-rizal-zaelani.vercel.app) |
-| **Try Next.js** | `TypeScript` `React` | Modern Next.js architecture and UI experimentation playground. | [Live App](https://try-nextjs-gilt.vercel.app) · [Code](https://github.com/rizalzaelani/try-nextjs) |
+| **PLIMS-DEV** | `TypeScript` | PLIMS platform development & web application. | [Live App](https://plims-dev.vercel.app) · [Code](https://github.com/rizalzaelani/PLIMS-DEV) |
+| **Try Next.js** | `TypeScript` | Modern Next.js architecture and UI experimentation playground. | [Live App](https://try-nextjs-gilt.vercel.app) · [Code](https://github.com/rizalzaelani/try-nextjs) |
+| **Labora** | `JavaScript` | Web application project. | [Code](https://github.com/rizalzaelani/labora) |
+| **rizalzaelani.github.io** | `HTML` | GitHub Pages personal site. | [Code](https://github.com/rizalzaelani/rizalzaelani.github.io) |
+| **rizalzaelani** | `SVG` `Actions` | This GitHub profile README with custom SVGs & automated workflows. | [Code](https://github.com/rizalzaelani/rizalzaelani) |
 
-### 🔒 Selected Private & Enterprise Works
+### 🔒 Private & Enterprise Works (30)
 
-| Project | Stack | Description | Status |
-| :--- | :---: | :--- | :---: |
-| **ERP Distributor** | `TypeScript` | Full-featured Enterprise Resource Planning & distribution system. | `🔒 Private` |
-| **TJ Distributor** | `JavaScript` | Distributor management & operations application for Terus Jaya. | `🔒 Private` |
-| **ZaeScale** | `TypeScript` | AI-powered image upscaling web application. | `🔒 Private` |
-| **Story Generator** | `Python` | Automated story & narrative generation pipeline. | `🔒 Private` |
-| **Carousel Generator** | `TypeScript` | Automated social media carousel design & export tool. | `🔒 Private` |
-| **Inventory Apps BE** | `C#` `.NET 6` | Scalable inventory management backend API. | `🔒 Private` |
+<details open>
+<summary><b>View All 30 Private &amp; Client Repositories</b></summary>
+<br />
+
+| # | Project | Stack | Description | Link / Status |
+| :-: | :--- | :---: | :--- | :---: |
+| 1 | **CU-ONE** | `TypeScript` | TypeScript application project. | `🔒 Private` |
+| 2 | **ContentForge** | `TypeScript` | AI-powered content creation and workflow platform. | [Live App](https://content-forge-hazel.vercel.app) |
+| 3 | **ELITE_APPLICATION** | `PHP` | ELITE APPLICATION. | `🔒 Private` |
+| 4 | **InventoryApps-be** | `C#` `.NET 6` | Inventory Apps Back-end .NET CORE 6. | `🔒 Private` |
+| 5 | **InventoryApps-fe** | `JavaScript` | Simple management inventory to trace handover event. | `🔒 Private` |
+| 6 | **PLIMS** | `Full-Stack` | PLIMS core system. | `🔒 Private` |
+| 7 | **autoclip** | `Python` | Automated video clipping & processing tool. | `🔒 Private` |
+| 8 | **carousel-generator** | `TypeScript` | Automated social media carousel generator. | `🔒 Private` |
+| 9 | **catra-upaya-salesman** | `JavaScript` | Salesman operations & tracking application. | `🔒 Private` |
+| 10 | **cocomecca** | `Web` | Website cocomecca.com. | `🔒 Private` |
+| 11 | **countdown-unaz** | `JavaScript` | Countdown unaz nurma back to Indonesia. | [Live App](https://unaziscominghome.vercel.app) |
+| 12 | **cse.nocola.co.id** | `PHP` | Customer Management Nocola IoT Solution. | `🔒 Private` |
+| 13 | **erp-bosowa-energi** | `JavaScript` | Enterprise Resource Planning PT. Bosowa Energi. | `🔒 Private` |
+| 14 | **erp-distributor** | `TypeScript` | Enterprise Resource Planning & distribution system. | `🔒 Private` |
+| 15 | **flux-ioh** | `PHP` | Replikasi flux console untuk Indosat. | `🔒 Private` |
+| 16 | **heartfelt-envelope-design** | `TypeScript` | Interactive digital letter & animated envelope experience. | [Live App](https://a-letter-to-you.vercel.app) |
+| 17 | **ikaftusk** | `HTML` | Web platform project. | `🔒 Private` |
+| 18 | **logsheet_geodipa** | `CSS` `Web` | Implementation of Logsheet Digital PT. Geo Dipa Energi. | `🔒 Private` |
+| 19 | **logsheet_legacy** | `PHP` | Digital logsheet legacy system. | `🔒 Private` |
+| 20 | **logsheet_php** | `PHP` | Digital logsheet PHP application. | `🔒 Private` |
+| 21 | **my-portfolio** | `MDX` | Developer portfolio built with MDX. | [Live App](https://my-portfolio-delta-wine.vercel.app) |
+| 22 | **personal-assistance** | `JavaScript` | MyAssist — Personal Assistant PWA (Tasks, Habits, Schedule, Ideas). | [Live App](https://personal-assistance-theta.vercel.app) |
+| 23 | **portfolio-rizal-zaelani** | `TypeScript` | Personal developer portfolio. | [Live App](https://portfolio-rizal-zaelani.vercel.app) |
+| 24 | **rizal-zaelani-portfolio** | `JavaScript` | Developer portfolio showcase. | [Live App](https://portfolio-rizal-zaelani-oybl.vercel.app) |
+| 25 | **story-generator** | `Python` | Automated story generation pipeline. | `🔒 Private` |
+| 26 | **tj-distributor** | `JavaScript` | Distributor Apps Terus Jaya. | `🔒 Private` |
+| 27 | **try_react_1** | `JavaScript` | React.js exploration project. | `🔒 Private` |
+| 28 | **uas-algoritma-soal3** | `C` | Program C untuk penghitungan diskon belanja - UAS Algoritma. | `🔒 Private` |
+| 29 | **zae-catalog-product** | `Web` | Product catalog web application. | `🔒 Private` |
+| 30 | **zaescale** | `TypeScript` | Zae AI image upscaler web application. | `🔒 Private` |
+
+</details>
 
 ---
 
