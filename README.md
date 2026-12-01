@@ -1,10 +1,4 @@
 <div align="center">
-  <img src="assets/r-lawliet-screen.svg" alt="R // Lawliet Broadcast Screen" width="490" />
-</div>
-
-<br />
-
-<div align="center">
   <img src="assets/l-brooding.gif" alt="L Lawliet — Brooding" width="490" />
 </div>
 
