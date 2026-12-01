@@ -21,6 +21,10 @@
   </a>
 </p>
 
+<p align="center">
+  <b>i love code</b> &nbsp;<img src="assets/cat-typing.gif" width="44" alt="Cat typing code" />&nbsp; <b>&amp; building cool stuff</b>
+</p>
+
 ---
 
 ## ⚡ Terminal Identity
@@ -30,6 +34,8 @@
 </div>
 
 <br />
+
+<img src="assets/cat-typing.gif" width="90" align="right" alt="Coding Cat" />
 
 - 🔭 Currently engineering full-stack & IoT solutions at **Nocola IoT Solution**
 - 🛠️ Experienced across **enterprise web apps, ERP/distributor systems, AI automation tools, and native mobile apps**
@@ -41,6 +47,8 @@
 
 ## 🚀 Featured Projects & Live Demos
 
+### 🌐 Public & Live Projects
+
 | Project | Stack | Description | Link |
 | :--- | :---: | :--- | :--- |
 | **ContentForge** | `TypeScript` `Next.js` | AI-powered content creation and workflow automation platform. | [Live App](https://content-forge-hazel.vercel.app) |
@@ -48,6 +56,17 @@
 | **Heartfelt Envelope** | `TypeScript` | Interactive digital letter & animated envelope web experience. | [Live App](https://a-letter-to-you.vercel.app) |
 | **Developer Portfolio** | `TypeScript` `Next.js` | Personal portfolio showcasing projects, skills, and engineering work. | [Live Site](https://portfolio-rizal-zaelani.vercel.app) |
 | **Try Next.js** | `TypeScript` `React` | Modern Next.js architecture and UI experimentation playground. | [Live App](https://try-nextjs-gilt.vercel.app) · [Code](https://github.com/rizalzaelani/try-nextjs) |
+
+### 🔒 Selected Private & Enterprise Works
+
+| Project | Stack | Description | Status |
+| :--- | :---: | :--- | :---: |
+| **ERP Distributor** | `TypeScript` | Full-featured Enterprise Resource Planning & distribution system. | `🔒 Private` |
+| **TJ Distributor** | `JavaScript` | Distributor management & operations application for Terus Jaya. | `🔒 Private` |
+| **ZaeScale** | `TypeScript` | AI-powered image upscaling web application. | `🔒 Private` |
+| **Story Generator** | `Python` | Automated story & narrative generation pipeline. | `🔒 Private` |
+| **Carousel Generator** | `TypeScript` | Automated social media carousel design & export tool. | `🔒 Private` |
+| **Inventory Apps BE** | `C#` `.NET 6` | Scalable inventory management backend API. | `🔒 Private` |
 
 ---
 
@@ -93,13 +112,20 @@
 ## 📊 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE" alt="GitHub Streak" />
+  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Summary & Activity" width="100%" />
 </div>
 
 <br />
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rizalzaelani&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=10B981&point=A855F7&area=true&area_color=22D3EE" alt="GitHub Activity Graph" />
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Stats" />
+  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most Commit Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE" alt="GitHub Streak" />
 </div>
 
 ---
