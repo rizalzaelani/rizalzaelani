@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/r-lawliet-screen.svg" alt="R // Lawliet Broadcast Screen" width="100%" />
+  <img src="assets/r-lawliet-screen.svg" alt="R // Lawliet Broadcast Screen" width="490" />
 </div>
 
 <br />
