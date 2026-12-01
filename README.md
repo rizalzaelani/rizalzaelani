@@ -1,0 +1,157 @@
+<div align="center">
+  <img src="assets/hero-banner.svg" alt="Rizal Zaelani — Full-Stack Developer" width="100%" />
+</div>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%40+Nocola+IoT+Solution;Building+Scalable+Web%2C+ERP+%26+IoT+Platforms;TypeScript+%E2%80%A2+Python+%E2%80%A2+PHP+%E2%80%A2+Swift+%E2%80%A2+.NET;Crafting+AI-Powered+Tools+%26+Clean+Interfaces" alt="Typing SVG" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rizalzaelani&label=PROFILE+VIEWS&color=0f172a&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/rizalzaelani?tab=followers">
+    <img src="https://img.shields.io/github/followers/rizalzaelani?label=Followers&style=for-the-badge&color=22D3EE&labelColor=0f172a&logo=github&logoColor=white" alt="GitHub Followers" />
+  </a>
+  <a href="https://portfolio-rizal-zaelani.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Live-10B981?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0f172a" alt="Portfolio" />
+  </a>
+  <a href="mailto:zaelanirizal.rz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Connect-A855F7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f172a" alt="Email" />
+  </a>
+</p>
+
+---
+
+## ⚡ Terminal Identity
+
+<div align="center">
+  <img src="assets/terminal-card.svg" alt="Rizal Zaelani Terminal Profile" width="820" />
+</div>
+
+<br />
+
+- 🔭 Currently engineering full-stack & IoT solutions at **Nocola IoT Solution**
+- 🛠️ Experienced across **enterprise web apps, ERP/distributor systems, AI automation tools, and native mobile apps**
+- 🌱 Exploring **AI-assisted developer workflows, real-time IoT architectures, and modern Apple/Swift ecosystems**
+- 🌐 Portfolio: **[portfolio-rizal-zaelani.vercel.app](https://portfolio-rizal-zaelani.vercel.app)**
+- 📫 Reach me at **[zaelanirizal.rz@gmail.com](mailto:zaelanirizal.rz@gmail.com)**
+
+---
+
+## 🚀 Featured Projects & Live Demos
+
+| Project | Stack | Description | Link |
+| :--- | :---: | :--- | :--- |
+| **ContentForge** | `TypeScript` `Next.js` | AI-powered content creation and workflow automation platform. | [Live App](https://content-forge-hazel.vercel.app) |
+| **DSH Lite** | `Swift` | Lightweight native Apple ecosystem application built with Swift. | [Source Code](https://github.com/rizalzaelani/dsh-lite) |
+| **Heartfelt Envelope** | `TypeScript` | Interactive digital letter & animated envelope web experience. | [Live App](https://a-letter-to-you.vercel.app) |
+| **Developer Portfolio** | `TypeScript` `Next.js` | Personal portfolio showcasing projects, skills, and engineering work. | [Live Site](https://portfolio-rizal-zaelani.vercel.app) |
+| **Try Next.js** | `TypeScript` `React` | Modern Next.js architecture and UI experimentation playground. | [Live App](https://try-nextjs-gilt.vercel.app) · [Code](https://github.com/rizalzaelani/try-nextjs) |
+
+---
+
+## 🛠️ Tech Stack & Arsenal
+
+<details open>
+<summary><b>Languages, Frameworks &amp; Tools</b></summary>
+<br />
+
+**Languages**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Frameworks & Platforms**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+**Tools & Infrastructure**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</details>
+
+---
+
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=10B981&currStreakLabel=22D3EE" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rizalzaelani&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=22D3EE&line=10B981&point=A855F7&area=true&area_color=22D3EE" alt="GitHub Activity Graph" />
+</div>
+
+---
+
+## 🕹️ Contribution Arcade
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake.svg" />
+    <img alt="Snake contribution animation" src="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/snake/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
+
+<details>
+<summary><b>👾 Switch to Pacman Mode</b></summary>
+<br />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/output/pacman-contribution-graph.svg" />
+    <img alt="Pacman contribution graph" src="https://raw.githubusercontent.com/rizalzaelani/rizalzaelani/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+</div>
+</details>
+
+---
+
+## 💡 Daily Dev Quote & Fun Fact
+
+<div align="center">
+
+<!--STARTS_HERE_QUOTE_README-->
+<i>❝First, solve the problem. Then, write the code.❞ — John Johnson</i>
+<!--ENDS_HERE_QUOTE_README-->
+
+</div>
+
+<br />
+
+<details>
+<summary><b>🧠 Engineering Philosophy</b></summary>
+
+```text
+1. Ship clean, maintainable systems — not just quick hacks.
+2. Automate repetitive workflows wherever possible.
+3. Good UX matters as much as solid backend architecture.
+4. Stay curious across stacks: web, mobile, IoT, and AI.
+```
+
+</details>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:10B981,100:A855F7&height=110&section=footer" width="100%" />
+</div>
