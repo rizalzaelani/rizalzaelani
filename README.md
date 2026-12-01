@@ -30,21 +30,23 @@
 </p>
 
 <p align="center">
-  <code>SURVEILLANCE CAM #04 // 02:14 AM</code> &nbsp;<img src="assets/cat-typing.gif" width="40" alt="Cat typing" />&nbsp; <code>SUBJECT STILL SHIPPING CODE</code>
+  <b>late night coding mode</b> &nbsp;<img src="assets/cat-typing.gif" width="42" alt="Cat typing" />&nbsp; <b>fueled by coffee &amp; sweets</b>
 </p>
 
 ---
 
-<table>
-  <tr>
-    <td width="62%" valign="middle">
-      <img src="assets/r-dossier-panel.svg" alt="Task Force File — Subject R" width="100%" />
-    </td>
-    <td width="38%" valign="middle" align="center">
-      <img src="assets/l-sitting.gif" alt="I have to sit like this" width="100%" />
-    </td>
-  </tr>
-</table>
+## 🕵️ About Me
+
+<img src="assets/l-sitting.gif" width="230" align="right" alt="L sitting on chair" />
+
+- 🔭 Full-Stack Developer at **Nocola IoT Solution** (`Purbalingga, Indonesia`)
+- 🛠️ Building **enterprise web apps, IoT platforms, ERP/distributor systems, and AI tools**
+- 🌱 Exploring **AI-assisted developer workflows, real-time IoT, and Swift/Apple ecosystems**
+- 🌐 Portfolio: **[portfolio-rizal-zaelani.vercel.app](https://portfolio-rizal-zaelani.vercel.app)**
+- 📫 Contact: **[zaelanirizal.rz@gmail.com](mailto:zaelanirizal.rz@gmail.com)**
+- 💬 *"I have to sit like this — otherwise my reasoning ability drops by 40%."*
+
+<br clear="right" />
 
 <br />
 
@@ -171,19 +173,10 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/l-neon.gif" alt="L Neon Resolve" width="100%" />
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/l-shadowed.gif" alt="L Shadowed Silence" width="100%" />
-    </td>
-  </tr>
-</table>
-
-<p align="center">
+<div align="center">
+  <img src="assets/l-neon.gif" alt="L Neon Resolve" width="460" />
+  <br /><br />
   <i>❝Learn to treasure your life, because unfortunately, it can be taken away from you anytime.❞ — L Lawliet</i>
   <br /><br />
   <code>END OF TRANSMISSION // JUSTICE WILL PREVAIL — R</code>
-</p>
+</div>
