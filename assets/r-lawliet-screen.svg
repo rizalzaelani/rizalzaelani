@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="100%" height="340">
+  <defs>
+    <radialGradient id="screenGlow" cx="50%" cy="44%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.08" />
+      <stop offset="65%" stop-color="#09090B" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="1" />
+    </radialGradient>
+    <pattern id="crtScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.04" stroke-width="1" />
+    </pattern>
+    <filter id="gothicGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Pure Black L-Monitor Frame -->
+  <rect width="900" height="340" rx="8" fill="#000000" />
+  <rect width="900" height="340" rx="8" fill="url(#screenGlow)" />
+  <rect width="900" height="340" rx="8" fill="url(#crtScan)" />
+  <rect x="1" y="1" width="898" height="338" rx="7" fill="none" stroke="#27272A" stroke-width="1.5" />
+
+  <!-- Top Broadcast Status -->
+  <circle cx="34" cy="30" r="4" fill="#DC2626">
+    <animate attributeName="opacity" values="1;0.15;1" dur="1.5s" repeatCount="indefinite" />
+  </circle>
+  <text x="48" y="34" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2">
+    WATARI RELAY // VOICE MASKING ACTIVE
+  </text>
+  <text x="866" y="34" text-anchor="end" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">
+    CH-01 [L-NODE]
+  </text>
+
+  <!-- Iconic Old English / Cloister Black "R" Vector Path -->
+  <g transform="translate(450, 150)" filter="url(#gothicGlow)">
+    <!-- Left Blackletter Vertical Stem + Ornate Top & Bottom Serifs -->
+    <path d="M -52,-76 L -34,-86 L -24,-78 L -24,52 L -14,62 L -36,74 L -56,60 L -46,50 L -46,-62 L -60,-56 L -64,-64 Z"
+          fill="#FAFAFA" />
+    <!-- Inner Parallel Hairline Stem (Cloister Black signature) -->
+    <path d="M -18,-66 L -14,-66 L -14,50 L -18,50 Z" fill="#FAFAFA" opacity="0.85" />
+    <!-- Upper Ornate Bowl -->
+    <path d="M -38,-72 C -10,-88 38,-84 52,-54 C 62,-32 48,-4 12,4 L -16,6 L -16,-6 L 8,-8 C 28,-12 34,-32 26,-48 C 18,-64 -10,-66 -32,-54 Z"
+          fill="#FAFAFA" />
+    <!-- Sweeping Gothic Right Leg -->
+    <path d="M -6,2 C 18,4 34,20 44,44 C 50,58 58,64 68,60 L 72,68 C 54,78 32,74 20,52 C 10,34 0,18 -16,14 Z"
+          fill="#FAFAFA" />
+    <!-- Subtle Crimson Accent Dot -->
+    <circle cx="64" cy="70" r="2.5" fill="#DC2626">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Identity Footer on Monitor -->
+  <text x="450" y="274" text-anchor="middle" fill="#FAFAFA" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="700" letter-spacing="10">
+    RIZAL ZAELANI
+  </text>
+  <text x="450" y="302" text-anchor="middle" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="3.5">
+    FULL-STACK DEVELOPER  •  NOCOLA IOT SOLUTION  •  PURBALINGGA
+  </text>
+</svg>
