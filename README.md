@@ -29,7 +29,9 @@
 
 ---
 
-## About
+<div align="center">
+  <img src="assets/sec-about.svg" alt="01 / About" width="100%" />
+</div>
 
 <br />
 
@@ -59,7 +61,9 @@ const rizal = {
 
 <br />
 
-## Projects
+<div align="center">
+  <img src="assets/sec-projects.svg" alt="02 / Projects" width="100%" />
+</div>
 
 <br />
 
@@ -114,7 +118,9 @@ const rizal = {
 
 <br />
 
-## Tech Stack
+<div align="center">
+  <img src="assets/sec-stack.svg" alt="03 / Tech Stack" width="100%" />
+</div>
 
 <br />
 
@@ -124,7 +130,9 @@ const rizal = {
 
 <br />
 
-## Analytics
+<div align="center">
+  <img src="assets/sec-analytics.svg" alt="04 / Analytics" width="100%" />
+</div>
 
 <br />
 
