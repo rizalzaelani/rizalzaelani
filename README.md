@@ -29,18 +29,53 @@
 
 ---
 
-## 🕵️ About Me
+<div align="center">
+  <img src="assets/r-section-about.svg" alt="01 // Subject Profile" width="100%" />
+</div>
 
-<img src="assets/l-sitting.gif" width="230" align="right" alt="L sitting on chair" />
+<br />
 
-- 🔭 Full-Stack Developer at **Nocola IoT Solution** (`Purbalingga, Indonesia`)
-- 🛠️ Building **enterprise web apps, IoT platforms, ERP/distributor systems, and AI tools**
-- 🌱 Exploring **AI-assisted developer workflows, real-time IoT, and Swift/Apple ecosystems**
-- 🌐 Portfolio: **[portfolio-rizal-zaelani.vercel.app](https://portfolio-rizal-zaelani.vercel.app)**
-- 📫 Contact: **[zaelanirizal.rz@gmail.com](mailto:zaelanirizal.rz@gmail.com)**
-- 💬 *"I have to sit like this — otherwise my reasoning ability drops by 40%."*
+<table>
+  <tr>
+    <td width="63%" valign="top">
 
-<br clear="right" />
+```ts
+const subject = {
+  name: "Rizal Zaelani",
+  codename: "L // Lawliet Mode",
+  role: "Full-Stack Developer @ Nocola IoT Solution",
+  base: "Purbalingga, Indonesia 🇮🇩",
+  building: [
+    "Enterprise Web Apps",
+    "IoT Platforms",
+    "ERP & Distributor Systems",
+    "AI Automation Tools",
+  ],
+  exploring: ["AI-Assisted Workflows", "Real-Time IoT", "Swift / Apple"],
+  posture: "Crouched (+40% Reasoning)",
+  fuel: ["Black Coffee", "Sugar Cubes"],
+};
+```
+
+<p align="left">
+  <a href="https://portfolio-rizal-zaelani.vercel.app">
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE_DOSSIER-050507?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="mailto:zaelanirizal.rz@gmail.com">
+    <img src="https://img.shields.io/badge/CONTACT-zaelanirizal.rz%40gmail.com-DC2626?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+> *"I have to sit like this — otherwise my reasoning ability drops by 40%."*
+
+</td>
+    <td width="37%" valign="middle" align="center">
+      <img src="assets/l-sitting.gif" width="100%" alt="L sitting on chair" />
+      <br />
+      <sub><code>FIG 01. OPTIMAL DEDUCTION POSTURE</code></sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
