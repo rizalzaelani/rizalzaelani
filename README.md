@@ -140,6 +140,14 @@
 <br />
 
 <div align="center">
+  <a href="https://git-wrapped.com/profiles/rizalzaelani">
+    <img src="https://git-wrapped.com/api/github/wrapped-card?username=rizalzaelani&theme=0" alt="My 2026 GitHub Wrapped" />
+  </a>
+</div>
+
+<br />
+
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=050507&ring=DC2626&fire=FAFAFA&currStreakLabel=DC2626" alt="Streak Telemetry" />
 </div>
 
