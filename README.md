@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/github/followers/rizalzaelani?label=FOLLOWERS&style=flat-square&color=DC2626&labelColor=050507&logo=github&logoColor=white" alt="Followers" />
   </a>
   <a href="https://portfolio-rizal-zaelani.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-FAFAFA?style=flat-square&logo=vercel&logoColor=black&labelColor=050507" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-LIVE-18181B?style=flat-square&logo=vercel&logoColor=white&labelColor=050507" alt="Portfolio" />
   </a>
   <a href="mailto:zaelanirizal.rz@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-CONNECT-DC2626?style=flat-square&logo=gmail&logoColor=white&labelColor=050507" alt="Email" />
@@ -59,11 +59,72 @@ const rizal = {
   </tr>
 </table>
 
+<details>
+<summary><code>🍬 L's Deduction Log — Coffee-to-Code Telemetry</code></summary>
+<br />
+
+```text
+[DEDUCTION // 0x4C]
+- Posture       : Knees up (+40% debugging accuracy)
+- Sugar Intake  : Optimal (2 cubes / sprint)
+- Peak Window   : 22:00 – 03:00 WIB
+- Hypothesis    : "Every production bug leaves a trace. Follow the logs."
+```
+
+</details>
+
 <br />
 
 <div align="center">
   <img src="assets/sec-projects.svg" alt="02 / Projects" width="100%" />
 </div>
+
+<br />
+
+**Featured Case Files**
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://plims-dev.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/case-plims-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/case-plims-light.svg" />
+          <img src="assets/case-plims-dark.svg" alt="Case 01: PLIMS-DEV" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://content-forge-hazel.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/case-contentforge-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/case-contentforge-light.svg" />
+          <img src="assets/case-contentforge-dark.svg" alt="Case 02: ContentForge" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/rizalzaelani">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/case-nocola-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/case-nocola-light.svg" />
+          <img src="assets/case-nocola-dark.svg" alt="Case 03: Nocola IoT and ERP" width="100%" />
+        </picture>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://personal-assistance-theta.vercel.app">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="assets/case-myassist-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="assets/case-myassist-light.svg" />
+          <img src="assets/case-myassist-dark.svg" alt="Case 04: MyAssist PWA" width="100%" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -73,7 +134,7 @@ const rizal = {
 | :-: | :--- | :---: | :--- | :--- |
 | `01` | **PLIMS-DEV** | `TypeScript` | PLIMS web application | [Live](https://plims-dev.vercel.app) · [Repo](https://github.com/rizalzaelani/PLIMS-DEV) |
 | `02` | **try-nextjs** | `TypeScript` | Next.js experimentation playground | [Live](https://try-nextjs-gilt.vercel.app) · [Repo](https://github.com/rizalzaelani/try-nextjs) |
-| `03` | **labora** | `JavaScript` | — | [Repo](https://github.com/rizalzaelani/labora) |
+| `03` | **labora** | `JavaScript` | JavaScript project | [Repo](https://github.com/rizalzaelani/labora) |
 | `04` | **rizalzaelani.github.io** | `HTML` | GitHub Pages personal site | [Repo](https://github.com/rizalzaelani/rizalzaelani.github.io) |
 | `05` | **rizalzaelani** | `Actions` | GitHub profile README &amp; workflows | [Repo](https://github.com/rizalzaelani/rizalzaelani) |
 
@@ -81,38 +142,50 @@ const rizal = {
 <summary><code>🔒 Private &amp; Client Works (30) — Click to expand</code></summary>
 <br />
 
+**Enterprise, IoT &amp; ERP (14)**
+
+| # | Project | Stack | Description | Status |
+| :-: | :--- | :---: | :--- | :---: |
+| `01` | **cse.nocola.co.id** | `PHP` | Customer Management Nocola IoT Solution | `Private` |
+| `02` | **erp-bosowa-energi** | `JavaScript` | Enterprise Resource Planning PT. Bosowa Energi | `Private` |
+| `03` | **erp-distributor** | `TypeScript` | ERP &amp; distribution system | `Private` |
+| `04` | **flux-ioh** | `PHP` | Replikasi flux console untuk Indosat | `Private` |
+| `05` | **PLIMS** | `Full-Stack` | PLIMS core | `Private` |
+| `06` | **ELITE_APPLICATION** | `PHP` | ELITE Application | `Private` |
+| `07` | **InventoryApps-be** | `C#` `.NET 6` | Inventory Apps Backend (.NET Core 6) | `Private` |
+| `08` | **InventoryApps-fe** | `JavaScript` | Inventory management &amp; handover tracker | `Private` |
+| `09` | **catra-upaya-salesman** | `JavaScript` | Salesman operations app | `Private` |
+| `10` | **tj-distributor** | `JavaScript` | Distributor Apps Terus Jaya | `Private` |
+| `11` | **logsheet_geodipa** | `CSS` | Logsheet Digital PT. Geo Dipa Energi | `Private` |
+| `12` | **logsheet_legacy** | `PHP` | Digital logsheet legacy | `Private` |
+| `13` | **logsheet_php** | `PHP` | Digital logsheet PHP | `Private` |
+| `14` | **CU-ONE** | `TypeScript` | Enterprise TypeScript application | `Private` |
+
+**AI, Automation &amp; Apps (6)**
+
 | # | Project | Stack | Description | Link / Status |
 | :-: | :--- | :---: | :--- | :---: |
-| `01` | **CU-ONE** | `TypeScript` | — | `Private` |
-| `02` | **ContentForge** | `TypeScript` | AI content creation platform | [Live](https://content-forge-hazel.vercel.app) |
-| `03` | **ELITE_APPLICATION** | `PHP` | ELITE Application | `Private` |
-| `04` | **InventoryApps-be** | `C#` `.NET 6` | Inventory Apps Backend (.NET Core 6) | `Private` |
-| `05` | **InventoryApps-fe** | `JavaScript` | Inventory management &amp; handover tracker | `Private` |
-| `06` | **PLIMS** | `Full-Stack` | PLIMS core | `Private` |
-| `07` | **autoclip** | `Python` | Automated video clipping tool | `Private` |
-| `08` | **carousel-generator** | `TypeScript` | Social media carousel generator | `Private` |
-| `09` | **catra-upaya-salesman** | `JavaScript` | Salesman operations app | `Private` |
-| `10` | **cocomecca** | `Web` | Website cocomecca.com | `Private` |
-| `11` | **countdown-unaz** | `JavaScript` | Countdown unaz nurma back to Indonesia | [Live](https://unaziscominghome.vercel.app) |
-| `12` | **cse.nocola.co.id** | `PHP` | Customer Management Nocola IoT Solution | `Private` |
-| `13` | **erp-bosowa-energi** | `JavaScript` | Enterprise Resource Planning PT. Bosowa Energi | `Private` |
-| `14` | **erp-distributor** | `TypeScript` | ERP &amp; distribution system | `Private` |
-| `15` | **flux-ioh** | `PHP` | Replikasi flux console untuk Indosat | `Private` |
-| `16` | **heartfelt-envelope-design** | `TypeScript` | Interactive digital letter &amp; envelope | [Live](https://a-letter-to-you.vercel.app) |
-| `17` | **ikaftusk** | `HTML` | — | `Private` |
-| `18` | **logsheet_geodipa** | `CSS` | Logsheet Digital PT. Geo Dipa Energi | `Private` |
-| `19` | **logsheet_legacy** | `PHP` | Digital logsheet legacy | `Private` |
-| `20` | **logsheet_php** | `PHP` | Digital logsheet PHP | `Private` |
-| `21` | **my-portfolio** | `MDX` | Personal portfolio (MDX) | [Live](https://my-portfolio-delta-wine.vercel.app) |
-| `22` | **personal-assistance** | `JavaScript` | MyAssist — Personal Assistant PWA | [Live](https://personal-assistance-theta.vercel.app) |
-| `23` | **portfolio-rizal-zaelani** | `TypeScript` | Personal portfolio | [Live](https://portfolio-rizal-zaelani.vercel.app) |
-| `24` | **rizal-zaelani-portfolio** | `JavaScript` | Personal portfolio | [Live](https://portfolio-rizal-zaelani-oybl.vercel.app) |
-| `25` | **story-generator** | `Python` | Automated story generator | `Private` |
-| `26` | **tj-distributor** | `JavaScript` | Distributor Apps Terus Jaya | `Private` |
-| `27` | **try_react_1** | `JavaScript` | React.js exploration | `Private` |
-| `28` | **uas-algoritma-soal3** | `C` | Program C penghitungan diskon belanja | `Private` |
-| `29` | **zae-catalog-product** | `Web` | Product catalog | `Private` |
-| `30` | **zaescale** | `TypeScript` | Zae AI image upscaler | `Private` |
+| `15` | **ContentForge** | `TypeScript` | AI content creation platform | [Live](https://content-forge-hazel.vercel.app) |
+| `16` | **zaescale** | `TypeScript` | Zae AI image upscaler | `Private` |
+| `17` | **autoclip** | `Python` | Automated video clipping tool | `Private` |
+| `18` | **carousel-generator** | `TypeScript` | Social media carousel generator | `Private` |
+| `19` | **story-generator** | `Python` | Automated story generator | `Private` |
+| `20` | **personal-assistance** | `JavaScript` | MyAssist — Personal Assistant PWA | [Live](https://personal-assistance-theta.vercel.app) |
+
+**Web, Portfolios &amp; Labs (10)**
+
+| # | Project | Stack | Description | Link / Status |
+| :-: | :--- | :---: | :--- | :---: |
+| `21` | **portfolio-rizal-zaelani** | `TypeScript` | Personal portfolio | [Live](https://portfolio-rizal-zaelani.vercel.app) |
+| `22` | **rizal-zaelani-portfolio** | `JavaScript` | Personal portfolio | [Live](https://portfolio-rizal-zaelani-oybl.vercel.app) |
+| `23` | **my-portfolio** | `MDX` | Personal portfolio (MDX) | [Live](https://my-portfolio-delta-wine.vercel.app) |
+| `24` | **cocomecca** | `Web` | Website cocomecca.com | `Private` |
+| `25` | **zae-catalog-product** | `Web` | Product catalog | `Private` |
+| `26` | **heartfelt-envelope-design** | `TypeScript` | Interactive digital letter &amp; envelope | [Live](https://a-letter-to-you.vercel.app) |
+| `27` | **countdown-unaz** | `JavaScript` | Countdown unaz nurma back to Indonesia | [Live](https://unaziscominghome.vercel.app) |
+| `28` | **ikaftusk** | `HTML` | Web project | `Private` |
+| `29` | **try_react_1** | `JavaScript` | React.js exploration | `Private` |
+| `30` | **uas-algoritma-soal3** | `C` | Program C penghitungan diskon belanja | `Private` |
 
 </details>
 
@@ -125,7 +198,11 @@ const rizal = {
 <br />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,php,swift,cs,c,nextjs,react,nodejs,dotnet,tailwind,docker,mysql,git,vercel,figma&theme=dark&perline=9" alt="Tech Stack" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/arsenal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/arsenal-light.svg" />
+    <img src="assets/arsenal-dark.svg" alt="Domain-Grouped Tech Arsenal" width="100%" />
+  </picture>
 </div>
 
 <br />
@@ -136,17 +213,22 @@ const rizal = {
 
 <br />
 
-<div align="center">
-  <a href="https://git-wrapped.com/profiles/rizalzaelani">
-    <img src="https://git-wrapped.com/api/github/wrapped-card?username=rizalzaelani&theme=0" alt="My 2026 GitHub Wrapped" />
-  </a>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=050507&ring=DC2626&fire=FAFAFA&currStreakLabel=DC2626" alt="Streak Telemetry" />
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="middle">
+      <a href="https://git-wrapped.com/profiles/rizalzaelani">
+        <img src="https://git-wrapped.com/api/github/wrapped-card?username=rizalzaelani&theme=0" alt="My 2026 GitHub Wrapped" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=09090B&ring=DC2626&fire=FAFAFA&currStreakLabel=DC2626" />
+        <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=rizalzaelani&theme=default&hide_border=true&background=FAFAFA&ring=DC2626&fire=DC2626&currStreakLabel=DC2626&currStreakNum=09090B&sideNums=09090B&sideLabels=52525B&dates=71717A" />
+        <img src="https://streak-stats.demolab.com?user=rizalzaelani&theme=dark&hide_border=true&background=09090B&ring=DC2626&fire=FAFAFA&currStreakLabel=DC2626" alt="Streak Telemetry" width="100%" />
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <br />
 

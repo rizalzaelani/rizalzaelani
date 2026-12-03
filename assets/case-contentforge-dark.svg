@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="100%">
+  <rect x="1" y="1" width="438" height="146" rx="10" fill="#09090B" stroke="#27272A" stroke-width="1.5" />
+  <path d="M 12,1 L 1,1 L 1,12" fill="none" stroke="#DC2626" stroke-width="2" />
+
+  <!-- Top Meta Row -->
+  <circle cx="22" cy="24" r="3.5" fill="#DC2626">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <text x="33" y="27.5" fill="#DC2626" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">CASE 02 // AI</text>
+  <text x="418" y="27.5" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">LIVE ↗</text>
+
+  <!-- Title & Description -->
+  <text x="20" y="64" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">ContentForge</text>
+  <text x="20" y="88" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">AI-powered content creation &amp; workflow platform</text>
+
+  <!-- Tech Pills -->
+  <rect x="20" y="108" width="84" height="22" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1" />
+  <text x="62" y="122.5" text-anchor="middle" fill="#E4E4E7" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">TypeScript</text>
+
+  <rect x="112" y="108" width="94" height="22" rx="5" fill="#18181B" stroke="#27272A" stroke-width="1" />
+  <text x="159" y="122.5" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, monospace" font-size="10.5">AI Platform</text>
+</svg>

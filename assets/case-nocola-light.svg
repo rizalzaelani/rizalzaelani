@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 148" width="100%">
+  <rect x="1" y="1" width="438" height="146" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.5" />
+  <path d="M 12,1 L 1,1 L 1,12" fill="none" stroke="#DC2626" stroke-width="2" />
+
+  <!-- Top Meta Row -->
+  <circle cx="22" cy="24" r="3.5" fill="#71717A" />
+  <text x="33" y="27.5" fill="#52525B" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.2">CASE 03 // ENTERPRISE</text>
+  <text x="418" y="27.5" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">PRIVATE</text>
+
+  <!-- Title & Description -->
+  <text x="20" y="64" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" letter-spacing="-0.3">Nocola IoT &amp; ERP</text>
+  <text x="20" y="88" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13">cse.nocola, erp-bosowa &amp; digital logsheet systems</text>
+
+  <!-- Tech Pills -->
+  <rect x="20" y="108" width="48" height="22" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" />
+  <text x="44" y="122.5" text-anchor="middle" fill="#18181B" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">PHP</text>
+
+  <rect x="76" y="108" width="76" height="22" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" />
+  <text x="114" y="122.5" text-anchor="middle" fill="#18181B" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">C# / .NET</text>
+
+  <rect x="160" y="108" width="84" height="22" rx="5" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1" />
+  <text x="202" y="122.5" text-anchor="middle" fill="#52525B" font-family="ui-monospace, monospace" font-size="10.5">IoT &amp; ERP</text>
+</svg>
