@@ -29,9 +29,7 @@
 
 ---
 
-<div align="center">
-  <img src="assets/r-section-about.svg" alt="01 // Subject Profile" width="100%" />
-</div>
+## About
 
 <br />
 
@@ -61,9 +59,7 @@ const rizal = {
 
 <br />
 
-<div align="center">
-  <img src="assets/r-section-evidence.svg" alt="02 // Evidence Board" width="100%" />
-</div>
+## Projects
 
 <br />
 
@@ -118,9 +114,7 @@ const rizal = {
 
 <br />
 
-<div align="center">
-  <img src="assets/r-section-arsenal.svg" alt="03 // Tech Stack" width="100%" />
-</div>
+## Tech Stack
 
 <br />
 
@@ -130,9 +124,7 @@ const rizal = {
 
 <br />
 
-<div align="center">
-  <img src="assets/r-section-telemetry.svg" alt="04 // Surveillance Telemetry" width="100%" />
-</div>
+## Analytics
 
 <br />
 
